@@ -204,10 +204,10 @@
     "gardenArea": "-",
     "sumOfOutsideAreas": "6,85",
     "sumOfAllAreas": "68,57",
-    "listingPriceForInvestors": "€ 488 100",
-    "listingPriceForPersonalUse": "€ 544 500",
+    "listingPriceForInvestors": "-",
+    "listingPriceForPersonalUse": "-",
     "commonCharges": "-",
-    "status": "Elérhető"
+    "status": "Eladva"
 },
 {
     "id": 11,
@@ -435,8 +435,8 @@
     "gardenArea": "153,07",
     "sumOfOutsideAreas": "200,61",
     "sumOfAllAreas": "282,81",
-    "listingPriceForInvestors": "€ 821 700",
-    "listingPriceForPersonalUse": "€ 908 000",
+    "listingPriceForInvestors": "€ 810 500",
+    "listingPriceForPersonalUse": "€ 899 000",
     "commonCharges": "-",
     "status": "Elérhető"
 },
@@ -582,10 +582,10 @@
     "gardenArea": "40,18",
     "sumOfOutsideAreas": "61,87",
     "sumOfAllAreas": "148,41",
-    "listingPriceForInvestors": "€ 820 600",
-    "listingPriceForPersonalUse": "€ 896 600",
+    "listingPriceForInvestors": "-",
+    "listingPriceForPersonalUse": "-",
     "commonCharges": "-",
-    "status": "Elérhető"
+    "status": "Eladva"
 },
 {
     "id": 29,
